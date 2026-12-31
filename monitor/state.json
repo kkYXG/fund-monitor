@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 07:39:02",
+  "updatedAt": "2026-12-31 14:03:06",
   "status": {
     "007091": {
       "buyable": false,
@@ -20,9 +20,9 @@
       "sgztMark": ""
     },
     "003837": {
-      "buyable": true,
-      "sgzt": "开放申购",
-      "name": "东方臻享纯债债券A",
+      "buyable": false,
+      "sgzt": "暂停申购",
+      "name": "国投瑞银白银期货(LOF)A",
       "sgztMark": ""
     }
   }
